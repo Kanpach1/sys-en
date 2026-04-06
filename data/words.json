@@ -1,0 +1,906 @@
+{
+  "title": "システム英単語 ミニマルフレーズ",
+  "description": "システム英単語に収録されたミニマルフレーズの一覧です。",
+  "words": [
+    {
+      "id": 1,
+      "word": "discuss",
+      "meaning": "〜を議論する",
+      "phrase": "discuss the problem",
+      "phraseJa": "その問題を議論する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 2,
+      "word": "provide",
+      "meaning": "〜を提供する",
+      "phrase": "provide food",
+      "phraseJa": "食料を提供する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 3,
+      "word": "require",
+      "meaning": "〜を必要とする",
+      "phrase": "require time",
+      "phraseJa": "時間を必要とする",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 4,
+      "word": "consider",
+      "meaning": "〜を考慮する",
+      "phrase": "consider the fact",
+      "phraseJa": "その事実を考慮する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 5,
+      "word": "suggest",
+      "meaning": "〜を提案する",
+      "phrase": "suggest a plan",
+      "phraseJa": "計画を提案する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 6,
+      "word": "develop",
+      "meaning": "〜を発達させる",
+      "phrase": "develop a new product",
+      "phraseJa": "新製品を開発する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 7,
+      "word": "maintain",
+      "meaning": "〜を維持する",
+      "phrase": "maintain order",
+      "phraseJa": "秩序を維持する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 8,
+      "word": "achieve",
+      "meaning": "〜を達成する",
+      "phrase": "achieve a goal",
+      "phraseJa": "目標を達成する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 9,
+      "word": "establish",
+      "meaning": "〜を設ける",
+      "phrase": "establish a rule",
+      "phraseJa": "規則を設ける",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 10,
+      "word": "produce",
+      "meaning": "〜を生み出す",
+      "phrase": "produce energy",
+      "phraseJa": "エネルギーを生み出す",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 11,
+      "word": "cause",
+      "meaning": "〜を引き起こす",
+      "phrase": "cause damage",
+      "phraseJa": "損害を引き起こす",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 12,
+      "word": "improve",
+      "meaning": "〜を改善する",
+      "phrase": "improve the situation",
+      "phraseJa": "状況を改善する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 13,
+      "word": "increase",
+      "meaning": "〜を増加させる",
+      "phrase": "increase the number",
+      "phraseJa": "数を増加させる",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 14,
+      "word": "reduce",
+      "meaning": "〜を減らす",
+      "phrase": "reduce the cost",
+      "phraseJa": "費用を減らす",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 15,
+      "word": "prevent",
+      "meaning": "〜を妨げる",
+      "phrase": "prevent disease",
+      "phraseJa": "病気を妨げる（予防する）",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 16,
+      "word": "affect",
+      "meaning": "〜に影響を与える",
+      "phrase": "affect health",
+      "phraseJa": "健康に影響を与える",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 17,
+      "word": "support",
+      "meaning": "〜を支援する",
+      "phrase": "support the family",
+      "phraseJa": "家族を支援する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 18,
+      "word": "protect",
+      "meaning": "〜を守る",
+      "phrase": "protect the environment",
+      "phraseJa": "環境を守る",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 19,
+      "word": "encourage",
+      "meaning": "〜を励ます",
+      "phrase": "encourage students",
+      "phraseJa": "学生たちを励ます",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 20,
+      "word": "describe",
+      "meaning": "〜を描写する",
+      "phrase": "describe the scene",
+      "phraseJa": "その場面を描写する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 21,
+      "word": "identify",
+      "meaning": "〜を特定する",
+      "phrase": "identify the cause",
+      "phraseJa": "原因を特定する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 22,
+      "word": "determine",
+      "meaning": "〜を決定する",
+      "phrase": "determine the result",
+      "phraseJa": "結果を決定する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 23,
+      "word": "recognize",
+      "meaning": "〜を認識する",
+      "phrase": "recognize the importance",
+      "phraseJa": "重要性を認識する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 24,
+      "word": "reveal",
+      "meaning": "〜を明らかにする",
+      "phrase": "reveal the truth",
+      "phraseJa": "真実を明らかにする",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 25,
+      "word": "seek",
+      "meaning": "〜を求める",
+      "phrase": "seek help",
+      "phraseJa": "助けを求める",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 26,
+      "word": "obtain",
+      "meaning": "〜を得る",
+      "phrase": "obtain information",
+      "phraseJa": "情報を得る",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 27,
+      "word": "adopt",
+      "meaning": "〜を採用する",
+      "phrase": "adopt a new policy",
+      "phraseJa": "新しい方針を採用する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 28,
+      "word": "apply",
+      "meaning": "〜を応用する",
+      "phrase": "apply the method",
+      "phraseJa": "その方法を応用する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 29,
+      "word": "tend",
+      "meaning": "〜する傾向がある",
+      "phrase": "tend to forget",
+      "phraseJa": "忘れがちである",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 30,
+      "word": "adapt",
+      "meaning": "〜を適応させる",
+      "phrase": "adapt to the environment",
+      "phraseJa": "環境に適応する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 31,
+      "word": "enable",
+      "meaning": "〜を可能にする",
+      "phrase": "enable us to communicate",
+      "phraseJa": "私たちがコミュニケーションできるようにする",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 32,
+      "word": "restrict",
+      "meaning": "〜を制限する",
+      "phrase": "restrict the use",
+      "phraseJa": "使用を制限する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 33,
+      "word": "contribute",
+      "meaning": "貢献する",
+      "phrase": "contribute to society",
+      "phraseJa": "社会に貢献する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 34,
+      "word": "involve",
+      "meaning": "〜を含む",
+      "phrase": "involve a risk",
+      "phraseJa": "危険を含む",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 35,
+      "word": "assume",
+      "meaning": "〜と仮定する",
+      "phrase": "assume that it is true",
+      "phraseJa": "それが真実だと仮定する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 36,
+      "word": "claim",
+      "meaning": "〜と主張する",
+      "phrase": "claim that he is right",
+      "phraseJa": "彼が正しいと主張する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 37,
+      "word": "argue",
+      "meaning": "〜と論じる",
+      "phrase": "argue about the issue",
+      "phraseJa": "その問題について議論する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 38,
+      "word": "indicate",
+      "meaning": "〜を示す",
+      "phrase": "indicate the direction",
+      "phraseJa": "方向を示す",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 39,
+      "word": "demonstrate",
+      "meaning": "〜を実証する",
+      "phrase": "demonstrate the ability",
+      "phraseJa": "能力を実証する",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 40,
+      "word": "ensure",
+      "meaning": "〜を確実にする",
+      "phrase": "ensure safety",
+      "phraseJa": "安全を確実にする",
+      "part": "動詞",
+      "section": 1
+    },
+    {
+      "id": 41,
+      "word": "significant",
+      "meaning": "重要な",
+      "phrase": "a significant change",
+      "phraseJa": "重要な変化",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 42,
+      "word": "various",
+      "meaning": "さまざまな",
+      "phrase": "various kinds of animals",
+      "phraseJa": "さまざまな種類の動物",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 43,
+      "word": "available",
+      "meaning": "利用できる",
+      "phrase": "available information",
+      "phraseJa": "利用できる情報",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 44,
+      "word": "complex",
+      "meaning": "複雑な",
+      "phrase": "a complex problem",
+      "phraseJa": "複雑な問題",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 45,
+      "word": "obvious",
+      "meaning": "明らかな",
+      "phrase": "an obvious mistake",
+      "phraseJa": "明らかな間違い",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 46,
+      "word": "essential",
+      "meaning": "不可欠な",
+      "phrase": "essential skills",
+      "phraseJa": "不可欠なスキル",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 47,
+      "word": "particular",
+      "meaning": "特定の",
+      "phrase": "a particular reason",
+      "phraseJa": "特定の理由",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 48,
+      "word": "current",
+      "meaning": "現在の",
+      "phrase": "the current situation",
+      "phraseJa": "現在の状況",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 49,
+      "word": "effective",
+      "meaning": "効果的な",
+      "phrase": "an effective method",
+      "phraseJa": "効果的な方法",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 50,
+      "word": "major",
+      "meaning": "主要な",
+      "phrase": "a major problem",
+      "phraseJa": "主要な問題",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 51,
+      "word": "likely",
+      "meaning": "〜しそうな",
+      "phrase": "likely to succeed",
+      "phraseJa": "成功しそうな",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 52,
+      "word": "recent",
+      "meaning": "最近の",
+      "phrase": "a recent study",
+      "phraseJa": "最近の研究",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 53,
+      "word": "similar",
+      "meaning": "似ている",
+      "phrase": "similar to ours",
+      "phraseJa": "私たちのものと似ている",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 54,
+      "word": "traditional",
+      "meaning": "伝統的な",
+      "phrase": "traditional culture",
+      "phraseJa": "伝統的な文化",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 55,
+      "word": "natural",
+      "meaning": "自然な",
+      "phrase": "a natural reaction",
+      "phraseJa": "自然な反応",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 56,
+      "word": "local",
+      "meaning": "地域の",
+      "phrase": "local government",
+      "phraseJa": "地方政府",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 57,
+      "word": "physical",
+      "meaning": "身体的な",
+      "phrase": "physical exercise",
+      "phraseJa": "身体的な運動",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 58,
+      "word": "positive",
+      "meaning": "前向きな",
+      "phrase": "a positive attitude",
+      "phraseJa": "前向きな態度",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 59,
+      "word": "negative",
+      "meaning": "否定的な",
+      "phrase": "a negative effect",
+      "phraseJa": "否定的な影響",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 60,
+      "word": "social",
+      "meaning": "社会的な",
+      "phrase": "social problems",
+      "phraseJa": "社会的な問題",
+      "part": "形容詞",
+      "section": 2
+    },
+    {
+      "id": 61,
+      "word": "environment",
+      "meaning": "環境",
+      "phrase": "protect the environment",
+      "phraseJa": "環境を守る",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 62,
+      "word": "society",
+      "meaning": "社会",
+      "phrase": "modern society",
+      "phraseJa": "現代社会",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 63,
+      "word": "culture",
+      "meaning": "文化",
+      "phrase": "Japanese culture",
+      "phraseJa": "日本文化",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 64,
+      "word": "technology",
+      "meaning": "技術",
+      "phrase": "advanced technology",
+      "phraseJa": "先進技術",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 65,
+      "word": "economy",
+      "meaning": "経済",
+      "phrase": "the global economy",
+      "phraseJa": "世界経済",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 66,
+      "word": "research",
+      "meaning": "研究",
+      "phrase": "scientific research",
+      "phraseJa": "科学的研究",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 67,
+      "word": "population",
+      "meaning": "人口",
+      "phrase": "the world population",
+      "phraseJa": "世界の人口",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 68,
+      "word": "community",
+      "meaning": "地域社会",
+      "phrase": "the local community",
+      "phraseJa": "地元の地域社会",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 69,
+      "word": "government",
+      "meaning": "政府",
+      "phrase": "the federal government",
+      "phraseJa": "連邦政府",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 70,
+      "word": "education",
+      "meaning": "教育",
+      "phrase": "higher education",
+      "phraseJa": "高等教育",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 71,
+      "word": "language",
+      "meaning": "言語",
+      "phrase": "a foreign language",
+      "phraseJa": "外国語",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 72,
+      "word": "information",
+      "meaning": "情報",
+      "phrase": "accurate information",
+      "phraseJa": "正確な情報",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 73,
+      "word": "health",
+      "meaning": "健康",
+      "phrase": "mental health",
+      "phraseJa": "精神的健康",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 74,
+      "word": "communication",
+      "meaning": "コミュニケーション",
+      "phrase": "global communication",
+      "phraseJa": "世界規模のコミュニケーション",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 75,
+      "word": "energy",
+      "meaning": "エネルギー",
+      "phrase": "renewable energy",
+      "phraseJa": "再生可能エネルギー",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 76,
+      "word": "species",
+      "meaning": "種",
+      "phrase": "endangered species",
+      "phraseJa": "絶滅危惧種",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 77,
+      "word": "resource",
+      "meaning": "資源",
+      "phrase": "natural resources",
+      "phraseJa": "天然資源",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 78,
+      "word": "behavior",
+      "meaning": "行動",
+      "phrase": "human behavior",
+      "phraseJa": "人間の行動",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 79,
+      "word": "opportunity",
+      "meaning": "機会",
+      "phrase": "an equal opportunity",
+      "phraseJa": "平等な機会",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 80,
+      "word": "relationship",
+      "meaning": "関係",
+      "phrase": "a close relationship",
+      "phraseJa": "密接な関係",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 81,
+      "word": "purpose",
+      "meaning": "目的",
+      "phrase": "the main purpose",
+      "phraseJa": "主な目的",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 82,
+      "word": "influence",
+      "meaning": "影響",
+      "phrase": "a strong influence",
+      "phraseJa": "強い影響",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 83,
+      "word": "difference",
+      "meaning": "違い",
+      "phrase": "a cultural difference",
+      "phraseJa": "文化的な違い",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 84,
+      "word": "knowledge",
+      "meaning": "知識",
+      "phrase": "basic knowledge",
+      "phraseJa": "基礎知識",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 85,
+      "word": "experience",
+      "meaning": "経験",
+      "phrase": "practical experience",
+      "phraseJa": "実践的な経験",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 86,
+      "word": "experiment",
+      "meaning": "実験",
+      "phrase": "conduct an experiment",
+      "phraseJa": "実験を行う",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 87,
+      "word": "evidence",
+      "meaning": "証拠",
+      "phrase": "clear evidence",
+      "phraseJa": "明確な証拠",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 88,
+      "word": "climate",
+      "meaning": "気候",
+      "phrase": "climate change",
+      "phraseJa": "気候変動",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 89,
+      "word": "challenge",
+      "meaning": "課題",
+      "phrase": "face a challenge",
+      "phraseJa": "課題に直面する",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 90,
+      "word": "solution",
+      "meaning": "解決策",
+      "phrase": "find a solution",
+      "phraseJa": "解決策を見つける",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 91,
+      "word": "benefit",
+      "meaning": "利益",
+      "phrase": "for the benefit of society",
+      "phraseJa": "社会の利益のために",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 92,
+      "word": "process",
+      "meaning": "過程",
+      "phrase": "the learning process",
+      "phraseJa": "学習の過程",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 93,
+      "word": "structure",
+      "meaning": "構造",
+      "phrase": "social structure",
+      "phraseJa": "社会構造",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 94,
+      "word": "system",
+      "meaning": "制度",
+      "phrase": "an educational system",
+      "phraseJa": "教育制度",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 95,
+      "word": "situation",
+      "meaning": "状況",
+      "phrase": "a difficult situation",
+      "phraseJa": "難しい状況",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 96,
+      "word": "issue",
+      "meaning": "問題",
+      "phrase": "a social issue",
+      "phraseJa": "社会問題",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 97,
+      "word": "theory",
+      "meaning": "理論",
+      "phrase": "a new theory",
+      "phraseJa": "新しい理論",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 98,
+      "word": "factor",
+      "meaning": "要因",
+      "phrase": "an important factor",
+      "phraseJa": "重要な要因",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 99,
+      "word": "role",
+      "meaning": "役割",
+      "phrase": "play an important role",
+      "phraseJa": "重要な役割を果たす",
+      "part": "名詞",
+      "section": 3
+    },
+    {
+      "id": 100,
+      "word": "approach",
+      "meaning": "取り組み",
+      "phrase": "a new approach",
+      "phraseJa": "新しい取り組み",
+      "part": "名詞",
+      "section": 3
+    }
+  ]
+}
